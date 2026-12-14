@@ -1,0 +1,22 @@
+# Data, captures and weights: regenerate with prep.py / train.py
+dataset*/
+data*/
+changenet_top/
+footage/
+frames/
+live_videos/
+models/
+*.pt
+*.png
+*.jpg
+*.mp4
+*.avi
+
+# Secrets
+.env*
+*.key
+*.pem
+
+# Python
+.venv/
+__pycache__/
